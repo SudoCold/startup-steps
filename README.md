@@ -9,6 +9,8 @@ Startup Steps is an offline Android app for learning how startups work. It conta
 
 Lessons, search, and progress work without a connection. The optional reference links open in your browser.
 
+Android screenshots: [Learn](docs/screenshots/learn.png) and [Roadmap](docs/screenshots/roadmap.png).
+
 ## Install
 
 Download the APK in [Releases](../../releases/latest) and open it on Android 8.0 or newer. If prompted, allow APK installs for the app you used to open it. The release also includes a SHA-256 checksum.

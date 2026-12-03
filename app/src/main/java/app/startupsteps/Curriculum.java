@@ -83,6 +83,7 @@ final class Curriculum {
     }
 
     private static int rank(Lesson lesson, String query) {
+        if (query.isEmpty()) return 0;
         String title = normalize(lesson.title);
         if (title.equals(query)) return 0;
         if (Arrays.asList(normalize(lesson.aliases).split(" ")).contains(query)) return 1;

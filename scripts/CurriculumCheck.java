@@ -31,6 +31,7 @@ public final class CurriculumCheck {
         require(curriculum.search("co-founder").get(0).id.equals("cofounder"), "Hyphenated alternative");
         require(curriculum.search("ladder-raccoon").isEmpty(), "Unknown word has no matches");
         require(curriculum.search(" ").size() == curriculum.lessons.size(), "Blank search shows all lessons");
+        require(curriculum.search("").get(0).id.equals("acquisition"), "Blank glossary is alphabetical");
 
         String heading = "# Stage|Summary|https://example.com\n";
         String broken = heading + "a|Example||b|Meaning|Story|Details|Why|Difference\n";
